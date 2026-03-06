@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315445535712",
+    "project_id": "bhurungamarionlineseba-6be3e",
+    "storage_bucket": "bhurungamarionlineseba-6be3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315445535712:android:276ee68b1a4a755c4e8185",
+        "android_client_info": {
+          "package_name": "com.example.bhurungamari_real_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNbcETTHiRUll3xH5fpR-6ks-qPe5TlJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
